@@ -1,0 +1,1 @@
+Bienvenue sur le Wiki de linkedin. On va accroitre nos connaissainces. 
